@@ -13,6 +13,7 @@ author_profile: true
 - Tongji University Young Talent Program (Category A) – High-Level Talent Research Project: "Assessment, Testing, and Decision Optimization for Autonomous Vehicles" (2026–2029)
 - Cooperative Project with Chongqing University of Technology (2025-2026)
 - Cooperative Project with Chongqing Vocational and Technical University of Mechatronics (2026-2027)
+- Shanghai Rapid Response Initiative for Specialized Talent Development, Course Lead (2026–2027)
 
 ## Currently Participated Projects <br>
 - National Key R&D Program “Key Special Project on Transportation Equipment and Intelligent Transportation Technology” — Autonomous Transportation System Computing Technology (2023-2027)
@@ -23,7 +24,6 @@ author_profile: true
 - Development and Validation of a Virtual Subjective Evaluation System for Intelligent Driving, Geely (2026-2027)
 - Flight Crew Fatigue State Monitoring, COMAC (2026-2027)
 - Tongji University–Jida Simulation Collaborative Research Initiative on Simulation AI Foundation Models (2026-2027)
-- Shanghai Rapid Response Initiative for Specialized Talent Development, Course Lead (2026–2027)
 
 ## Previously Participated Projects <br>
 - Rural Autonomous Vehicle Research Program. US. DOT.
