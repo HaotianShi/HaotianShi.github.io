@@ -34,9 +34,9 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 12. Mao, J., Liu, L., Huang, H., Lu, W., Yang, K., Tang, T., & **Shi, H.**\*. (2026). Estimating urban traffic patterns through GPS trace data from car-hailing vehicles: A temporal-spatial analysis. *Journal of Transportation Engineering, Part A: Systems*, 152(9).
 
-13. 丁上轩，石皓天*，王洁，孙剑. (2026). 非常态交通事件下混合交通流扰动抑制的宏微观协同控制方法[J/OL]. 中国公路学报.
+13. 丁上轩，**石皓天**\*，王洁，孙剑. (2026). 非常态交通事件下混合交通流扰动抑制的宏微观协同控制方法[J/OL]. 中国公路学报.
 
-14. 黄容，白玉，石皓天*. (2026). 因果门控驱动的非机动车行为泛化预测与解释[J/OL]. 中国公路学报. 
+14. 黄容，白玉，**石皓天**\*. (2026). 因果门控驱动的非机动车行为泛化预测与解释[J/OL]. 中国公路学报. 
 
 15. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, Zheng, X., & Ran, B. (2026). Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network. *IEEE Transactions on Automation Science and Engineering*, 23, 13136–13153. (SCI, JIF: 7.9, Q1)
 
