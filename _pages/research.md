@@ -488,7 +488,7 @@ We develop closed-loop simulation methodologies for evaluating end-to-end autono
   <a href="https://github.com/siyingli99/Aether" target="_blank" rel="noopener noreferrer">Aether</a>
 </p>
 
-### [RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting Takeover Requests Design](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6218524) (TR Part C, Under Review)
+### [RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting Takeover Requests Design](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6218524) (TR Part C, 2026, Accepted)
 <p>
   <img src="/images/Risk3D.png" alt="RiskMatrix-3D dual-risk controllable closed-loop testing framework"
        style="float:left; width:clamp(140px,38%,350px); height:auto; margin:0 16px 8px 0;" />
