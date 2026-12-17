@@ -10,7 +10,7 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 ## Journal Articles <br>
 (* corresponding author; ‡ co‑first author)
 
-1. Xie, A., **Shi, H.**\*., Sun, J., & Sun, J. RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting. *Transportation Research Part C: Emerging Technologies*
+1. Xie, A., **Shi, H.**\*., Sun, J., & Sun, J. RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting. *Transportation Research Part C: Emerging Technologies*.
 
 2. Zhao, Y., Wang, J., Wang, S., Yan, Z., **Shi, H.**, Sun, J., Sun, J., & Ni, Y. (2027). Failure-driven diagnosis and targeted adaptation of vision–language models for safety-critical scene understanding in end-to-end autonomous driving. Accident Analysis & Prevention.
 
