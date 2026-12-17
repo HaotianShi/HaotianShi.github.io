@@ -8,7 +8,7 @@ author_profile: true
 ## Editorial Roles, Organizing Activities, & Professional Memberships <br>
 - Young Editorial Board - Journal of Green Energy and Intelligent Transportation (Q1, IF=21.5)
 - Associate Editor (Regular Papers) - IEEE Conference on Automation and AI for Mobility, Connectivity and Sustainability (AIMCS)
-- Lead Guest Editor - Journal of *Electronics* (Q1), Special Issue “Advanced Control Technologies for Next‑Generation Autonomous Vehicles”
+- Lead Guest Editor - Journal of *Electronics* (Q2), Special Issue “Advanced Control Technologies for Next‑Generation Autonomous Vehicles”
 - Guest Editor - Journal of *Expert Systems* (Q2), Special Issue "Safe and Trustworthy Autonomous Systems in Real-World Environments"
 - Guest Editor - the Special Issue on “Key Technologies for Autonomous Driving Evaluation,” China Journal of Highway and Transport
 - Area Editor - Connected, Cooperative, and Automated Transportation, The 27th COTA International Conference of Transportation Professionals (CICTP 2027)
