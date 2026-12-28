@@ -16,6 +16,7 @@ author_profile: true
 
 ## Teaching Support  
 **College of Transportation Engineering, Tongji University**
+- Transportation Systems Analysis (English) - Fall 2026  
 - Practical Training in Intelligent Vehicle–Infrastructure Systems - Spring 2026  
 - Introduction to Intelligent Transportation and Vehicles - Spring 2026  
 - Traffic Engineering - Fall 2025  
