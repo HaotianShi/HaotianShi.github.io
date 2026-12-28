@@ -72,6 +72,10 @@ author_profile: true
 - **Deep Reinforcement Learning-Based Distributed Control of Connected and Automated Vehicles under Communication Failure**  
   Guest Lecture, CVEN 307: Transportation System, Texas A&M University, 2022.
 
+- **Top 10, ASCE T&DI Technical Committee on Artificial Intelligence Student Competition (2021)**  
+  *Connected Automated Vehicle Cooperative Control with a Deep Reinforcement Learning Approach in a Mixed Traffic Environment.*  
+  **Shi, H.**, Zhou, Y., Wu, K., Wang, X., Lin, Y., & Ran, B.
+
 ## Class Advisor & Mentor
 **Tongji University**
 - Class Advisor, Class 13 (2025 Cohort), Qidi College (同济大学启迪书院-2025级13班班主任)  
