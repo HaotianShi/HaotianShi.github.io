@@ -115,7 +115,7 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 52. Dong, H., **Shi, H.**, Wang, G., & Zhao, F. Skillful use of technology to ensure equipment shape and position tolerance requirements. *Journal of Ordnance Equipment Engineering*, 33(12), 49–50. (中文核心期刊)
     
 
-## Conference Proceedings & Presentations <br>
+## Conference Papers <br>
 
 1. Ding, S., Luo, X., Wang, J., & **Shi, H.**\* (2027). Macroscopic–Microscopic Cooperative Control for Disturbance Suppression in Mixed Traffic Flow under Non-Recurrent Traffic Incidents. *106th Annual Meeting of the Transportation Research Board (TRB 2027)*, Washington, D.C.
 
@@ -147,97 +147,83 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 15. He et al. (2026). A Multi-Strategy Cooperative Control Decision Generation Framework for Non-Recurrent Traffic. *10th CAA International Conference on Vehicular Control and Intelligence (CVCI 2026)*.
 
-16. **Shi, H.** (2026). OnSite Autonomous Driving Public Testing Service Platform. *7th Workshop on Intelligent Transportation Systems between Tongji University and the University of Tokyo*. (Presentation)
+16. Bai, Y., Huang, R., & **Shi, H.**\* (2026). Graph Model-Driven Causal Inference for Non-Motorized Vehicle Behavior. *IEEE International Conference on Intelligent Transportation Systems (ITSC 2026)*. (Oral Presentation)
 
-17. Bai, Y., Huang, R., & **Shi, H.**\* (2026). Graph Model-Driven Causal Inference for Non-Motorized Vehicle Behavior. *IEEE International Conference on Intelligent Transportation Systems (ITSC 2026)*. (Oral Presentation)
+17. Li, S., Ni, Y., Sun, J., Sun, J., & **Shi, H.**\* (2026). DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing. *European Conference on Computer Vision (ECCV 2026, Main Conference)*, pp. 512–530.
 
-18. Li, S., Ni, Y., Sun, J., Sun, J., & **Shi, H.**\* (2026). DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing. *European Conference on Computer Vision (ECCV 2026, Main Conference)*, pp. 512–530.
+18. You, J., **Shi, H.**\*, et al. (2026). FollowGen: A Scaled Noise Conditional Diffusion Model for Car-Following Trajectory Prediction. *15th Asia-Pacific Conference on Transportation and the Environment (APTE 2026)*.
 
-19. **Shi, H.** (2026). AI-Empowered Autonomous Driving: Behavior Modeling, Control Optimization, and End-to-End Testing. *26th COTA International Conference of Transportation Professionals (CICTP 2026)*, Young Scholars Forum. (Invited Oral Presentation)
+19. Wang, J., Zhao, Y., **Shi, H.**\*, & Sun, J. (2026). Optimizing Takeover Request Strategies in Automated Driving: A Behavioral Stage-Based Cognitive Process Modeling Approach. *IEEE Intelligent Vehicles Symposium (IV 2026)*, pp. 867–874. (Oral Presentation)
 
-20. You, J., **Shi, H.**\*, et al. (2026). FollowGen: A Scaled Noise Conditional Diffusion Model for Car-Following Trajectory Prediction. *15th Asia-Pacific Conference on Transportation and the Environment (APTE 2026)*.
+20. Nie, T., Mei, Y., Tang, Y., He, J., Sun, J., **Shi, H.**, Ma, W., & Sun, J. (2026). Steerable Adversarial Scenario Generation through Test-Time Preference Alignment. *International Conference on Learning Representations (ICLR 2026)*. (Conference Paper)
 
-21. Wang, J., Zhao, Y., **Shi, H.**\*, & Sun, J. (2026). Optimizing Takeover Request Strategies in Automated Driving: A Behavioral Stage-Based Cognitive Process Modeling Approach. *IEEE Intelligent Vehicles Symposium (IV 2026)*, pp. 867–874. (Oral Presentation)
+21. Bai, Y., Huang, R., & **Shi, H.**\* (2026). DyScene—Enhancing Physical Realism: A Physics-Informed Graph Convolutional Network for Multimodal Stochastic Bicycle Trajectories Prediction. *105th Annual Meeting of the Transportation Research Board (TRB 2026)*, Washington, D.C.
 
-22. **Shi, H.** (2026). End-to-End V2X Cooperative Autonomous Driving Method for Safety and Long-Tail Generalization. *China Intelligent New Energy Vehicles and Smart Transportation Young Scholars Forum (AUTO-E 2026)*. (Invited Oral Presentation)
+22. Liang, S., Ma, C., Li, P., **Shi, H.**, Liu, J., & Li, X. (2026). Real-Time Lane-Level Crash Detection on Freeways Using Sparse Telematics Data. *105th Annual Meeting of the Transportation Research Board (TRB 2026)*, Washington, D.C.
 
-23. Nie, T., Mei, Y., Tang, Y., He, J., Sun, J., **Shi, H.**, Ma, W., & Sun, J. (2026). Steerable Adversarial Scenario Generation through Test-Time Preference Alignment. *International Conference on Learning Representations (ICLR 2026)*. (Conference Paper)
+23. Xie, C., Zheng, Y., Li, S., Bai, L., **Shi, H.**, & Ran, B. (2025). A Physics-Informed Neural Network for Lane-Changing Trajectory Reconstruction from Noisy and Sparse Observations. *29th International Conference of the Hong Kong Society for Transportation Studies (HKSTS 2025)*.
 
-24. Bai, Y., Huang, R., & **Shi, H.**\* (2026). DyScene—Enhancing Physical Realism: A Physics-Informed Graph Convolutional Network for Multimodal Stochastic Bicycle Trajectories Prediction. *105th Annual Meeting of the Transportation Research Board (TRB 2026)*, Washington, D.C.
+24. Ma, C., Zhou, H., Zhang, P., Ma, K., **Shi, H.**, & Li, X. (2025). Safety Assurance Adaptive Control in Automated Vehicles: A Case Study on Modular Vehicles. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-25. Liang, S., Ma, C., Li, P., **Shi, H.**, Liu, J., & Li, X. (2026). Real-Time Lane-Level Crash Detection on Freeways Using Sparse Telematics Data. *105th Annual Meeting of the Transportation Research Board (TRB 2026)*, Washington, D.C.
+25. Zhang, P., Zhou, H., Huang, H., **Shi, H.**, Long, K., & Li, X. (2025). Online Adaptive Platoon Control for Connected and Automated Vehicles via Physical Enhanced Residual Learning. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-26. Xie, C., Zheng, Y., Li, S., Bai, L., **Shi, H.**, & Ran, B. (2025). A Physics-Informed Neural Network for Lane-Changing Trajectory Reconstruction from Noisy and Sparse Observations. *29th International Conference of the Hong Kong Society for Transportation Studies (HKSTS 2025)*.
+26. You, J., **Shi, H.**\*, Wu, K., Long, K., Fu, S., Chen, S.\*, & Ran, B. (2025). Crossfusor: A Cross-Attention Transformer Enhanced Conditional Diffusion Model for Car-Following Trajectory Prediction. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-27. **Shi, H.** (2025). Construction Technology of Virtual–Real Fusion Testing Platform for Autonomous Driving. *RISE Week 2025: Co-Creating Resilient Urban Futures*. (Presentation)
+27. Ma, K., Zhou, H., Zhang, Y., **Shi, H.**, Ma, C., Li, Z., Zhang, P., Liang, Z., & Li, X. (2025). Automated Vehicle Longitudinal Stability Analysis: Controller Design and Field Test. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-28. Ma, C., Zhou, H., Zhang, P., Ma, K., **Shi, H.**, & Li, X. (2025). Safety Assurance Adaptive Control in Automated Vehicles: A Case Study on Modular Vehicles. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+28. Long, K., **Shi, H.**, Zhou, Y., & Li, X. (2025). Physics Enhanced Residual Policy Learning (PERPL) for Safety Cruising in Mixed Traffic Platooning under Actuator and Communication Delay. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-29. Zhang, P., Zhou, H., Huang, H., **Shi, H.**, Long, K., & Li, X. (2025). Online Adaptive Platoon Control for Connected and Automated Vehicles via Physical Enhanced Residual Learning. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+29. Long, K., **Shi, H.**, Liu, J., & Li, X. (2025). VLM-MPC: Vision Language Foundation Model (VLM)-Guided Model Predictive Controller (MPC) for Autonomous Driving. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-30. You, J., **Shi, H.**\*, Wu, K., Long, K., Fu, S., Chen, S.\*, & Ran, B. (2025). Crossfusor: A Cross-Attention Transformer Enhanced Conditional Diffusion Model for Car-Following Trajectory Prediction. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+30. Ma, K., Zhou, H., **Shi, H.**, Ma, C., & Li, X. (2025). Understanding Autonomous Vehicle Behavior: A Soft-Margin Approach in Piecewise Linear Model. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-31. Ma, K., Zhou, H., Zhang, Y., **Shi, H.**, Ma, C., Li, Z., Zhang, P., Liang, Z., & Li, X. (2025). Automated Vehicle Longitudinal Stability Analysis: Controller Design and Field Test. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+31. Gan, R., **Shi, H.**\*, Li, P., Wu, K., An, B., Li, L., Ma, J., Ma, C., & Ran, B. (2025). Goal-Based Neural Physics Vehicle Trajectory Prediction Model. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-32. Long, K., **Shi, H.**, Zhou, Y., & Li, X. (2025). Physics Enhanced Residual Policy Learning (PERPL) for Safety Cruising in Mixed Traffic Platooning under Actuator and Communication Delay. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+32. You, J., **Shi, H.**\*, Jiang, Z., Huang, Z., Gan, R., Wu, K., Cheng, X., Li, X., & Ran, B. (2025). V2X-VLM: End-to-End V2X Cooperative Autonomous Driving through Large Vision-Language Models. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-33. Long, K., **Shi, H.**, Liu, J., & Li, X. (2025). VLM-MPC: Vision Language Foundation Model (VLM)-Guided Model Predictive Controller (MPC) for Autonomous Driving. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+33. Huo, J., Liang, Z., **Shi, H.**\*, Ma, K., Li, X., & Liu, Z. (2025). Vehicle Trajectory Tracking on Snowy Roads: A Model Predictive Control Method. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-34. Ma, K., Zhou, H., **Shi, H.**, Ma, C., & Li, X. (2025). Understanding Autonomous Vehicle Behavior: A Soft-Margin Approach in Piecewise Linear Model. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+34. Wu, K., **Shi, H.**\*, Zhou, Y.\*, & Ran, B. (2025). Hypergraph-Based Motion Generation and Planning with Multi-Modal Interaction Relational Reasoning. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-35. Gan, R., **Shi, H.**\*, Li, P., Wu, K., An, B., Li, L., Ma, J., Ma, C., & Ran, B. (2025). Goal-Based Neural Physics Vehicle Trajectory Prediction Model. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+35. Long, K., Liang, Z., **Shi, H.**, Shi, L., Chen, S., & Li, X. (2025). Traffic Oscillations Mitigation with Physics Enhanced Residual Learning (PERL)-Based Predictive Control. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-36. You, J., **Shi, H.**\*, Jiang, Z., Huang, Z., Gan, R., Wu, K., Cheng, X., Li, X., & Ran, B. (2025). V2X-VLM: End-to-End V2X Cooperative Autonomous Driving through Large Vision-Language Models. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+36. Li, Z., Bao, Z., Meng, H., **Shi, H.**\*, Li, Q., Yao, H., & Li, X. (2025). Interaction Dataset of Autonomous Vehicles with Traffic Lights and Signs. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-37. Huo, J., Liang, Z., **Shi, H.**\*, Ma, K., Li, X., & Liu, Z. (2025). Vehicle Trajectory Tracking on Snowy Roads: A Model Predictive Control Method. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+37. Tian, K.‡, **Shi, H.**‡, Zhou, Y., & Li, S. (2025). Physically Analyzable AI-Based Nonlinear Platoon Dynamics Modeling during Traffic Oscillation: A Koopman Approach. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-38. Wu, K., **Shi, H.**\*, Zhou, Y.\*, & Ran, B. (2025). Hypergraph-Based Motion Generation and Planning with Multi-Modal Interaction Relational Reasoning. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+38. Di, Y., **Shi, H.**\*, Zhang, W., Ding, H., Zheng, X., & Ran, B. (2025). Cooperative Route Guidance and Flow Control for Mixed Road Networks Comprising Expressway and Arterial Network. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-39. Long, K., Liang, Z., **Shi, H.**, Shi, L., Chen, S., & Li, X. (2025). Traffic Oscillations Mitigation with Physics Enhanced Residual Learning (PERL)-Based Predictive Control. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+39. Di, Y., Zhang, W., **Shi, H.**\*, Ding, H., Huo, J., & Ran, B. (2025). The Expressway Network Design Problem for Multiple Urban Subregions Based on the Macroscopic Fundamental Diagram. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-40. Li, Z., Bao, Z., Meng, H., **Shi, H.**\*, Li, Q., Yao, H., & Li, X. (2025). Interaction Dataset of Autonomous Vehicles with Traffic Lights and Signs. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+40. Di, Y., Zhang, W., You, J., **Shi, H.**\*, Li, H., Ding, H., & Ran, B. (2025). A Cooperative Flow Control for Multiple Urban Regions Coupled with an Expressway Network. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
 
-41. Tian, K.‡, **Shi, H.**‡, Zhou, Y., & Li, S. (2025). Physically Analyzable AI-Based Nonlinear Platoon Dynamics Modeling during Traffic Oscillation: A Koopman Approach. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+41. Zhou, H., Huang, H.\*, Zhang, P., **Shi, H.**\*, Long, K., & Li, X.\* (2024). Online Physical Enhanced Residual Learning for Connected Autonomous Vehicles Platoon Centralized Control. *IEEE Intelligent Vehicles Symposium (IV 2024)*. arXiv:2402.11468.
 
-42. Di, Y., **Shi, H.**\*, Zhang, W., Ding, H., Zheng, X., & Ran, B. (2025). Cooperative Route Guidance and Flow Control for Mixed Road Networks Comprising Expressway and Arterial Network. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+42. Long, K., **Shi, H.**\*, Sheng, Z., Li, X.\*, & Chen, S. (2024). A Physics Enhanced Residual Learning (PERL) Framework for Vehicle Trajectory Prediction. *ASCE International Conference on Transportation and Development (ICTD 2024)*. (Conference Presentation)
 
-43. Di, Y., Zhang, W., **Shi, H.**\*, Ding, H., Huo, J., & Ran, B. (2025). The Expressway Network Design Problem for Multiple Urban Subregions Based on the Macroscopic Fundamental Diagram. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+43. **Shi, H.**, Dong, S., Wu, Y., Li, S., Zhou, Y., & Ran, B. (2024). Generative Adversarial Network for Car Following Trajectory Generation and Anomaly Detection. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
 
-44. Di, Y., Zhang, W., You, J., **Shi, H.**\*, Li, H., Ding, H., & Ran, B. (2025). A Cooperative Flow Control for Multiple Urban Regions Coupled with an Expressway Network. *104th Annual Meeting of the Transportation Research Board (TRB 2025)*, Washington, D.C.
+44. Wu, K., Zhou, Y., **Shi, H.**\*, Li, X., & Ran, B. (2024). Graph-Based Interaction-Aware Multimodal 2D Vehicle Trajectory Prediction Using Diffusion Graph Convolutional Networks. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
 
-45. Zhou, H., Huang, H.\*, Zhang, P., **Shi, H.**\*, Long, K., & Li, X.\* (2024). Online Physical Enhanced Residual Learning for Connected Autonomous Vehicles Platoon Centralized Control. *IEEE Intelligent Vehicles Symposium (IV 2024)*. arXiv:2402.11468.
+45. Long, K., Sheng, Z., **Shi, H.**\*, Li, X.\*, Chen, S., & Ahn, S. (2024). A Physics Enhanced Residual Learning (PERL) Framework for Vehicle Trajectory Prediction. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
 
-46. Long, K., **Shi, H.**\*, Sheng, Z., Li, X.\*, & Chen, S. (2024). A Physics Enhanced Residual Learning (PERL) Framework for Vehicle Trajectory Prediction. *ASCE International Conference on Transportation and Development (ICTD 2024)*. (Conference Presentation)
+46. Long, K., **Shi, H.**\*, Chen, Z., Liang, Z., Li, X.\*, & de Souza, F. (2024). Bi-Scale Car-Following Model Calibration for Corridor Based on Trajectory. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
 
-47. **Shi, H.**, Dong, S., Wu, Y., Li, S., Zhou, Y., & Ran, B. (2024). Generative Adversarial Network for Car Following Trajectory Generation and Anomaly Detection. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
+47. Ma, K., Li, X., **Shi, H.**, Ma, C., Huang, Z., Ghiasi, A., Wang, Q., Hourdos, J., & McHale, G. (2024). A Novel Non-Linear Car-Following Model for Automated Vehicle: Development, Calibration, and Validation. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
 
-48. Wu, K., Zhou, Y., **Shi, H.**\*, Li, X., & Ran, B. (2024). Graph-Based Interaction-Aware Multimodal 2D Vehicle Trajectory Prediction Using Diffusion Graph Convolutional Networks. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
+48. Chen, T., **Shi, H.**\*, Parker, S. T., Vorhes, G., & Noyce, D. A. (2023). Conceptual Development for a Generalized Tribal Crash Safety Dashboard. *ASCE International Conference on Transportation and Development (ICTD 2023)*. (Poster; Presentation ID: 2252954)
 
-49. Long, K., Sheng, Z., **Shi, H.**\*, Li, X.\*, Chen, S., & Ahn, S. (2024). A Physics Enhanced Residual Learning (PERL) Framework for Vehicle Trajectory Prediction. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
+49. Chen, T., **Shi, H.**\*, Parker, S. T., Vorhes, G., & Noyce, D. A. (2023). Conceptual Development for a Generalized Tribal Crash Safety Dashboard. *102nd Annual Meeting of the Transportation Research Board (TRB 2023)*, Washington, D.C. (Podium; TRBAM-23-02333)
 
-50. Long, K., **Shi, H.**\*, Chen, Z., Liang, Z., Li, X.\*, & de Souza, F. (2024). Bi-Scale Car-Following Model Calibration for Corridor Based on Trajectory. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
+50. **Shi, H.**, Chen, D., Zheng, N., Wang, X., Zhou, Y., & Ran, B. (2023). Distributed Connected Automated Vehicles Control under Real-Time Aggregated Macroscopic Car-Following Behavior Estimation Based on Deep Reinforcement Learning. *102nd Annual Meeting of the Transportation Research Board (TRB 2023)*, Washington, D.C. (Poster; TRBAM-23-02403)
 
-51. Ma, K., Li, X., **Shi, H.**, Ma, C., Huang, Z., Ghiasi, A., Wang, Q., Hourdos, J., & McHale, G. (2024). A Novel Non-Linear Car-Following Model for Automated Vehicle: Development, Calibration, and Validation. *103rd Annual Meeting of the Transportation Research Board (TRB 2024)*, Washington, D.C. (Poster)
+51. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). How to Collect Tribal Crash Data Properly? Experience from a New Wisconsin Crash Reporting System. *International Conference on Transportation and Development 2022*, pp. 48–60. (Conference Proceedings; DOI: 10.1061/9780784484333.005)
 
-52. **Shi, H.** (2023). Mixed Platoon Control Strategy of Connected Automated Vehicles Based on Physics-Informed Deep Reinforcement Learning. *INFORMS Annual Meeting 2023*. (Panel Speaker)
+52. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). Tribal Crash Reporting System Improvements in Wisconsin. *101st Annual Meeting of the Transportation Research Board (TRB 2022)*, Washington, D.C. (Podium; TRBAM-22-02539)
 
-53. **Shi, H.** (2023). Mixed Platoon Control Strategy of Connected and Automated Vehicles Based on Physics-Informed Deep Reinforcement Learning. *Young Faculty & Practitioner Workshop, ASCE International Conference on Transportation and Development (ICTD 2023)*. (Panel Speaker; Presentation ID: 2438399)
+53. **Shi, H.**, Nie, Q., Fu, S., Wang, X., Zhou, Y., & Ran, B. (2022). A Distributed Deep Reinforcement Learning Based Integrated Dynamic Bus Control System in a Connected Environment. *101st Annual Meeting of the Transportation Research Board (TRB 2022)*, Washington, D.C. (Poster; TRBAM-22-00882)
 
-54. Chen, T., **Shi, H.**\*, Parker, S. T., Vorhes, G., & Noyce, D. A. (2023). Conceptual Development for a Generalized Tribal Crash Safety Dashboard. *ASCE International Conference on Transportation and Development (ICTD 2023)*. (Poster; Presentation ID: 2252954)
-
-55. Chen, T., **Shi, H.**\*, Parker, S. T., Vorhes, G., & Noyce, D. A. (2023). Conceptual Development for a Generalized Tribal Crash Safety Dashboard. *102nd Annual Meeting of the Transportation Research Board (TRB 2023)*, Washington, D.C. (Podium; TRBAM-23-02333)
-
-56. **Shi, H.**, Chen, D., Zheng, N., Wang, X., Zhou, Y., & Ran, B. (2023). Distributed Connected Automated Vehicles Control under Real-Time Aggregated Macroscopic Car-Following Behavior Estimation Based on Deep Reinforcement Learning. *102nd Annual Meeting of the Transportation Research Board (TRB 2023)*, Washington, D.C. (Poster; TRBAM-23-02403)
-
-57. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). How to Collect Tribal Crash Data Properly? Experience from a New Wisconsin Crash Reporting System. *International Conference on Transportation and Development 2022*, pp. 48–60. (Conference Proceedings; DOI: 10.1061/9780784484333.005)
-
-58. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). Tribal Crash Reporting System Improvements in Wisconsin. *101st Annual Meeting of the Transportation Research Board (TRB 2022)*, Washington, D.C. (Podium; TRBAM-22-02539)
-
-59. **Shi, H.**, Nie, Q., Fu, S., Wang, X., Zhou, Y., & Ran, B. (2022). A Distributed Deep Reinforcement Learning Based Integrated Dynamic Bus Control System in a Connected Environment. *101st Annual Meeting of the Transportation Research Board (TRB 2022)*, Washington, D.C. (Poster; TRBAM-22-00882)
-
-60. **Shi, H.**, Zhou, Y., Wu, K., Wang, X., Lin, Y., & Ran, B. (2021). Connected Automated Vehicle Cooperative Control with a Deep Reinforcement Learning Approach in a Mixed Traffic Environment. *ASCE Transportation & Development Institute Technical Committee on Artificial Intelligence Student Competition*. (Top 10 in Competition)
-
-61. Chen, T., **Shi, H.**, Vorhes, G., Parker, S. T., & Noyce, D. A. (2020). Data and System Architecture Improvements for Statewide Crash Mapping and Analysis. *99th Annual Meeting of the Transportation Research Board (TRB 2020)*, Washington, D.C. (Poster; Paper No. 20-05109)
+54. Chen, T., **Shi, H.**, Vorhes, G., Parker, S. T., & Noyce, D. A. (2020). Data and System Architecture Improvements for Statewide Crash Mapping and Analysis. *99th Annual Meeting of the Transportation Research Board (TRB 2020)*, Washington, D.C. (Poster; Paper No. 20-05109)
 
 
 ## Granted Invention Patents <br>
