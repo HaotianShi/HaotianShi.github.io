@@ -155,7 +155,7 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 19. Wang, J., Zhao, Y., **Shi, H.**\*, & Sun, J. (2026). Optimizing Takeover Request Strategies in Automated Driving: A Behavioral Stage-Based Cognitive Process Modeling Approach. *IEEE Intelligent Vehicles Symposium (IV 2026)*, pp. 867–874. (Oral Presentation)
 
-20. Nie, T., Mei, Y., Tang, Y., He, J., Sun, J., **Shi, H.**, Ma, W., & Sun, J. (2026). Steerable Adversarial Scenario Generation through Test-Time Preference Alignment. *International Conference on Learning Representations (ICLR 2026)*. (Conference Paper)
+20. Nie, T., Mei, Y., Tang, Y., He, J., Sun, J., **Shi, H.**, Ma, W., & Sun, J. (2026). Steerable Adversarial Scenario Generation through Test-Time Preference Alignment. *International Conference on Learning Representations (ICLR 2026). 
 
 21. Bai, Y., Huang, R., & **Shi, H.**\* (2026). DyScene—Enhancing Physical Realism: A Physics-Informed Graph Convolutional Network for Multimodal Stochastic Bicycle Trajectories Prediction. *105th Annual Meeting of the Transportation Research Board (TRB 2026)*, Washington, D.C.
 
