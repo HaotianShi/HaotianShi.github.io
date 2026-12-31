@@ -28,10 +28,10 @@ author_profile: true
   *Research Area: Non-Motorized Vehicle Interaction Behavior Modeling*
 
 - **Zhenghan Zhang** (Fall 2025 - Present, Co-advised with Prof. Xinghua Li)  
-  *Research Area: Smart Transportation and Transportation Data Science*
+  <em data-zh="研究方向：自动驾驶人机交互影响评估">Research Area: Impact Assessment of Human–Machine Interaction in Autonomous Driving</em>
 
 - [**Xucheng Luo**](https://tops.tongji.edu.cn/info/1241/2750.htm) (Fall 2026 - Present)  
-  *Research Area: End-to-End Autonomous Driving Decision-Making & Human-Vehicle Interaction*
+  <em data-zh="研究方向：港区自动驾驶与世界模型">Research Area: Autonomous Driving in Port Areas &amp; World Models</em>
   
 - [**Shangxuan Ding**](https://tops.tongji.edu.cn/info/1241/2736.htm) (Fall 2026 - Present)  
   *Research Area: Connected Automated Transportation Systems Control and Optimization*
