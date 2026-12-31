@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: faculty
 title: "Teaching"
 permalink: /teaching/
 author_profile: true

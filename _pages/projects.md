@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: faculty
 title: "Projects"
 permalink: /projects/
 author_profile: true

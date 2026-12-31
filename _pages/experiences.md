@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: faculty
 title: "Background"
 permalink: /experiences/
 author_profile: true

@@ -1,28 +1,45 @@
 ---
+layout: faculty
 permalink: /
 title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
+office_en: "Room A503, Tongda Building, Jiading Campus, Tongji University"
+office_zh: "同济大学嘉定校区通达馆 A503"
+join_en: >-
+  Dr. Shi recruits multiple Ph.D. and master’s students each year and welcomes applications from postdoctoral researchers on a rolling basis. He particularly encourages applicants with backgrounds in transportation, automotive engineering, computer science, mathematics, or related fields. Students interested in autonomous driving, intelligent transportation systems, artificial intelligence, and human–machine interaction are welcome to apply.
+join_zh: >-
+  石皓天每年招收多名博士生和硕士生，并长期招收博士后。欢迎具备交通、车辆、计算机、自动化、数学等学科背景，对自动驾驶、智能交通、基础大模型、人工智能、人机交互等方向感兴趣的同学报考。导师可推荐学生赴国（境）外一流学府学习、交流或工作。
 ---
 
-I am Haotian Shi (石皓天), a Tenured Associate Professor at the College of Transportation Engineering, Tongji University. I received my Ph.D. degree in Transportation Engineering from University of Wisconsin-Madison. I have a multidisciplinary academic background spanning transportation engineering, computer science, and mechanical engineering, with degrees from the University of Wisconsin–Madison and Tianjin University, including a Ph.D. and M.S. in Transportation Engineering, an M.S. and B.S. in Computer Science, and an M.S. and B.S. in Power Machinery & Engineering.
+<div class="biography" lang="en" markdown="1">
 
-My primary research interests include Driving Behavior Modeling & Prediction, Connected Automated Vehicle (CAV) Control, Traffic Management, AV Human-Machine Interaction, and 3D Scene Generation for E2E AV Testing. I have served as Principal Investigator (PI) on multiple national- and provincial/ministerial-level research projects, including three funded by the National Natural Science Foundation of China (NSFC) through its Excellent Young Scientists Fund, General Program, and Young Scientists Fund (Category C). I have authored over 100 academic papers published/accepted in top-tier transportation or computer science journals/conferences such as TR Part C/E、IEEE T-ITS、CACAIE、ECCV、ICLR. Additionally, I hold more than 30 granted invention patents in United States and China.
+Dr. Haotian Shi (石皓天) is currently a **Tenured Associate Professor** at the College of Transportation Engineering, Tongji University.
 
-I recruit multiple Ph.D. and Master’s students each year and welcome Postdoctoral researchers on a rolling basis, particularly those with backgrounds in transportation, automotive engineering, computer science, mathematics, and related fields. Students interested in autonomous driving, intelligent transportation systems, AI, and human-machine interaction are welcome to apply.
+His academic background spans transportation engineering, computer science, and mechanical engineering. He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison, where he also earned master’s degrees in Transportation Engineering and Computer Science. He holds a B.S. in Computer Science and both a B.S. and an M.S. in Power Machinery and Engineering from Tianjin University.
 
-Office Room: Tongda Building A503, Jiading Campus, Tongji University.
+His research focuses on driving behavior modeling and prediction, connected and automated vehicle (CAV) control, traffic management, human–machine interaction in automated driving, and 3D scene generation for testing end-to-end autonomous driving systems.
 
-我是石皓天，目前在同济大学交通学院任研究员/长聘副教授。我博士毕业于美国威斯康星大学麦迪逊分校，拥有交通工程（博士+硕士）、计算机科学（硕士+学士）、动力机械及工程（硕士+学士）多学位教育背景，入选国家级青年人才计划（2024）。
+Dr. Shi has served as principal investigator on multiple national, provincial, and ministerial research projects. Three were funded by the National Natural Science Foundation of China (NSFC) through its Excellent Young Scientists Fund, General Program, and Young Scientists Fund (Category C).
 
-主要研究方向包括自动驾驶行为建模与控制优化、端到端算法测试与场景生成、智能驾驶人机交互、智能网联交通系统等。主持国家自然科学基金3项（优青（海外）、面上项目、青年C类）等多项国家级、省部级项目。累计在TR Part C/E、IEEE Trans.、ECCV、ICLR等国际顶刊/顶会发表及录用学术论文100余篇。授权中美发明专利30余项。入选国家级青年人才计划、上海市白玉兰人才计划（海外）、上海市晨光计划。获国家自然科学基金委指导的首届OnSite自动驾驶算法挑战赛高速赛段第三名（指导教师带队）、美国威斯康辛智能交通协会奖（年度唯一获奖者）、SAE汽车智能交通技术创新奖一等奖、IEEE“塑造智能交通未来”一等奖等奖项。担任《GEITS》等一区期刊编委/青年编委，世界交通运输大会（WTC）智能云管云控、智能网联与车路协同控制、CAV政策法规、智能驾驶出行服务等技术委员会国际委员，中国公路学会高级会员。
+He has authored **more than 100 papers** published or accepted in leading transportation and computer science journals and conferences, including Transportation Research Parts C and E, IEEE T-ITS, CACAIE, ECCV, and ICLR. He holds **more than 30 granted invention patents** in the United States and China.
 
-每年招收多名博士生和硕士生，并长期招收博士后。欢迎具备交通、车辆、计算机、自动化、数学等学科背景，对自动驾驶、智能交通、基础大模型、AI、人机交互等方向感兴趣的同学报考。导师可推荐国（境）外一流学府学习交流工作机会。
+</div>
 
-办公室：同济大学嘉定校区通达馆A503
+<div class="biography" lang="zh-CN" markdown="1">
 
-For More Information
-------
-For more information, please contact me at [shihaotian95@tongji.edu.cn](mailto:shihaotian95@tongji.edu.cn)
+石皓天，现任同济大学交通学院**研究员/长聘副教授**，2024 年入选国家级青年人才计划。
+
+他博士毕业于美国威斯康星大学麦迪逊分校，拥有交通工程博士和硕士学位、计算机科学硕士和学士学位，以及动力机械及工程硕士和学士学位。
+
+主要研究方向包括自动驾驶行为建模与控制优化、端到端算法测试与场景生成、智能驾驶人机交互、智能网联交通系统等。主持国家自然科学基金项目 3 项，分别为优青（海外）、面上项目和青年科学基金项目（C 类），另主持多项国家级、省部级科研项目。
+
+在 TR Part C/E、IEEE Transactions 系列期刊、CACAIE、ECCV、ICLR 等国际顶级期刊和会议上发表或获录用学术论文 **100 余篇**，获中美授权发明专利 **30 余项**。
+
+入选上海市白玉兰人才计划（海外）、上海市晨光计划。获美国威斯康辛智能交通协会奖（年度唯一获奖者）、SAE 汽车智能交通技术创新奖一等奖、IEEE“塑造智能交通未来”一等奖等奖项。作为指导教师，带队获国家自然科学基金委指导的首届 OnSite 自动驾驶算法挑战赛高速赛段第三名。
+
+担任《GEITS》等一区期刊编委或青年编委，世界交通运输大会（WTC）智能云管云控、智能网联与车路协同控制、CAV 政策法规、智能驾驶出行服务等技术委员会国际委员，现为中国公路学会高级会员。
+
+</div>

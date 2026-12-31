@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" fill="none" stroke="#6496d4">
+ <defs>
+  <pattern id="a" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".83" fill="#6592c4" stroke="none"/></pattern>
+  <path id="b" d="M-40 501 C268 316 316 537 560 277S836 109 1031 -64"/>
+  <path id="c" d="M88 -4 C260 213 405 182 616 314 S923 459 1022 565"/>
+  <g id="r"><use href="#b"/><use href="#b" y="7"/><use href="#b" y="14"/><use href="#b" y="21"/><use href="#b" y="28"/><use href="#b" y="35"/></g>
+  <g id="s"><use href="#c"/><use href="#c" y="6"/><use href="#c" y="12"/><use href="#c" y="18"/><use href="#c" y="24"/><use href="#c" y="30"/></g>
+ </defs>
+ <rect width="960" height="500" fill="url(#a)" stroke="none" opacity=".23"/>
+ <g opacity=".38" stroke-width=".85" transform="rotate(-7 480 250)"><use href="#r" y="-64"/><use href="#r" y="-22"/><use href="#r" y="20"/><use href="#r" y="62"/></g>
+ <g opacity=".24" stroke-width=".85" transform="rotate(-4 480 250)"><use href="#s" y="-32"/><use href="#s" y="4"/><use href="#s" y="40"/></g>
+</svg>

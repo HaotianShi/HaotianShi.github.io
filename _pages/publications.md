@@ -1,18 +1,18 @@
 ---
-layout: archive
+layout: faculty
 title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-You can also find my latest publications on my [Google Scholar](https://scholar.google.com/citations?user=_YbzjdUAAAAJ&hl=en) profile.
+Dr. Shi’s latest publications are also available on his [Google Scholar](https://scholar.google.com/citations?user=_YbzjdUAAAAJ&hl=en) profile.
 
 ## Journal Articles <br>
 (* corresponding author; ‡ co‑first author)
 
 1. Zhao, Y., Wang, J., Ni, Y., **Shi, H.**, Sun, J., & Sun, J. (2027). Towards pre-crash safety in closed-loop autonomous driving: A safety-feedback-guided curriculum and corrective replay framework. Accident Analysis & Prevention, 242, Article 108944.
 
-2. Xie, A., **Shi, H.**\*., Sun, J., & Sun, J. (2027). RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting. *Transportation Research Part C: Emerging Technologies*.
+2. Xie, A., **Shi, H.**\*, Sun, J., & Sun, J. (2027). [RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting](https://doi.org/10.1016/j.trc.2026.106236). *Transportation Research Part C: Emerging Technologies*.
 
 3. Zhao, Y., Wang, J., Wang, S., Yan, Z., **Shi, H.**, Sun, J., Sun, J., & Ni, Y. (2027). Failure-driven diagnosis and targeted adaptation of vision–language models for safety-critical scene understanding in end-to-end autonomous driving. Accident Analysis & Prevention.
 
@@ -24,11 +24,11 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 7. Wang, J., **Shi, H.**, Zhao, Y., Zhao, X., Liang, H., Hang, P., & Sun, J. (2027). Chain-like cognitive processes in human-machine co-driving: Uncovering causal-chain mechanisms of driver takeover failure. *Transportation Research Part C: Emerging Technologies*, 194, 105972.
 
-8. Wang, J., Zhao, Y., Zhao, X., **Shi, H.**\*, & Sun, J. (2026). Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design. *Transportation Research Part C: Emerging Technologies*, 105930. (SCI, Q1)
+8. Wang, J., Zhao, Y., Zhao, X., **Shi, H.**\*, & Sun, J. (2026). [Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design](https://doi.org/10.1016/j.trc.2026.105930). *Transportation Research Part C: Emerging Technologies*, 105930. (SCI, Q1)
 
 9. You, J., Li, P., Jiang, Z., Huang, Z., Gan, R., **Shi, H.**, & Ran, B. (2026). SEAL: Vision-language model-based safe end-to-end cooperative autonomous driving with adaptive long-tail modeling. *Accident Analysis & Prevention*, 238, 108748.
 
-10. Fu, S., **Shi, H.**\*, Liang, S., Ma, W., & Ran, B. (2026). Recovering large-scale urban traffic flow data from sparse observations via analytical optimization. *Computer-Aided Civil and Infrastructure Engineering*, 51, 100180. (SCI, Q1)
+10. Fu, S., **Shi, H.**\*, Liang, S., Ma, W., & Ran, B. (2026). [Recovering large-scale urban traffic flow data from sparse observations via analytical optimization](https://doi.org/10.1016/j.cacaie.2026.100180). *Computer-Aided Civil and Infrastructure Engineering*, 51, 100180. (SCI, Q1)
 
 11. Chen, Q., Liu, X., Ding, S., Chen, S., **Shi, H.**, & Liang, J. (2026). Observer-based control for vehicle platoons under uncertainties and measurement noise. *Journal of the Franklin Institute*, 363(15), 109016.
 
@@ -36,13 +36,13 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 13. Liang, S., Ma, C., Li, P., **Shi, H.**, Liu, J., Zhou, H., Long, K., Cao, B., Szymkowski, T., Shi, X., & Li, X. (2026). Real-time lane-level abnormal traffic detection on freeways using sparse telematics data. *Accident Analysis & Prevention*, 234, 108607.
 
-14. Mao, J., Liu, L., Huang, H., Lu, W., Yang, K., Tang, T., & **Shi, H.**\*. (2026). Estimating urban traffic patterns through GPS trace data from car-hailing vehicles: A temporal-spatial analysis. *Journal of Transportation Engineering, Part A: Systems*, 152(9).
+14. Mao, J., Liu, L., Huang, H., Lu, W., Yang, K., Tang, T., & **Shi, H.**\*. (2026). [Estimating urban traffic patterns through GPS trace data from car-hailing vehicles: A temporal-spatial analysis](https://ascelibrary.org/doi/10.1061/JTEPBS.TEENG-9166). *Journal of Transportation Engineering, Part A: Systems*, 152(9).
 
 15. 丁上轩，**石皓天**\*，王洁，孙剑. (2026). 非常态交通事件下混合交通流扰动抑制的宏微观协同控制方法[J/OL]. 中国公路学报.
 
 16. 黄容，白玉，**石皓天**\*. (2026). 因果门控驱动的非机动车行为泛化预测与解释[J/OL]. 中国公路学报. 
 
-17. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, Zheng, X., & Ran, B. (2026). Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network. *IEEE Transactions on Automation Science and Engineering*, 23, 13136–13153. (SCI, JIF: 7.9, Q1)
+17. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, Zheng, X., & Ran, B. (2026). [Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network](https://doi.org/10.1109/TASE.2026.3713629). *IEEE Transactions on Automation Science and Engineering*, 23, 13136–13153. (SCI, JIF: 7.9, Q1)
 
 18. 孙剑，王洁，蒋溪彦，**石皓天**，李子睿，赵晓聪. (2026). 自动驾驶汽车驾驶人分阶段接管反应时间预测[J/OL]. *中国公路学报*, 1–25 [2026-06-07]. https://link.cnki.net/urlid/61.1313.u.20260507.1320.002.
 
@@ -50,65 +50,65 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 20. Long, K., **Shi, H.**, Liu, J., Xiao, C., & Li, X. (2026). VLM-MPC: Model predictive controller augmented vision language model for autonomous driving. *Transportation Research Part C: Emerging Technologies*, 183, 105487.
 
-21. You, J., Jiang, Z., Huang, Z., **Shi, H.**\*, Gan, R., Wu, K., Cheng, X., Li, X., & Ran, B. (2026). V2X-VLM: End-to-end V2X cooperative autonomous driving through large vision-language models. *Transportation Research Part C: Emerging Technologies*, 183, 105457. (SCI, JIF: 7.9, Q1)
+21. You, J., Jiang, Z., Huang, Z., **Shi, H.**\*, Gan, R., Wu, K., Cheng, X., Li, X., & Ran, B. (2026). [V2X-VLM: End-to-end V2X cooperative autonomous driving through large vision-language models](https://linkinghub.elsevier.com/retrieve/pii/S0968090X25004619). *Transportation Research Part C: Emerging Technologies*, 183, 105457. (SCI, JIF: 7.9, Q1)
 
-22. You, J., Gan, R., Tang, W., Huang, Z., Liu, J., Jiang, Z., **Shi, H.**\*, et al. (2025). FollowGen: A scaled noise conditional diffusion model for car-following trajectory prediction. *Communications in Transportation Research*, 5, 100215. (SCI, JIF: 14.5, Q1)
+22. You, J., Gan, R., Tang, W., Huang, Z., Liu, J., Jiang, Z., **Shi, H.**\*, et al. (2025). [FollowGen: A scaled noise conditional diffusion model for car-following trajectory prediction](https://doi.org/10.1016/j.commtr.2025.100215). *Communications in Transportation Research*, 5, 100215. (SCI, JIF: 14.5, Q1)
 
-23. Wu, K., Zhou, Y.\*, **Shi, H.**\*, Lord, D., Ran, B., & Ye, X. (2025). Hypergraph-based motion generation with multi-modal interaction relational reasoning. *Transportation Research Part C: Emerging Technologies*, 180, 105349. (SCI, JIF: 7.9, Q1)
+23. Wu, K., Zhou, Y.\*, **Shi, H.**\*, Lord, D., Ran, B., & Ye, X. (2025). [Hypergraph-based motion generation with multi-modal interaction relational reasoning](https://doi.org/10.1016/j.trc.2025.105349). *Transportation Research Part C: Emerging Technologies*, 180, 105349. (SCI, JIF: 7.9, Q1)
 
-24. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, You, J., Li, H., & Ran, B. (2025). A cooperation control for multiple urban regions traffic flow coupled with an expressway network. *IEEE Transactions on Network Science and Engineering*, 12(6), 5058–5072. (SCI, JIF: 7.9, Q1)
+24. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, You, J., Li, H., & Ran, B. (2025). [A cooperation control for multiple urban regions traffic flow coupled with an expressway network](https://ieeexplore.ieee.org/abstract/document/11045413). *IEEE Transactions on Network Science and Engineering*, 12(6), 5058–5072. (SCI, JIF: 7.9, Q1)
 
-25. Gan, R., **Shi, H.**\*, Li, P.\*, Wu, K., An, B., You, J., Li, L., Ma, J., Ma, C., & Ran, B. (2025). Goal-based neural physics vehicle trajectory prediction model. *Transportation Research Part C: Emerging Technologies*, 179, 105283. (SCI, JIF: 7.9, Q1)
+25. Gan, R., **Shi, H.**\*, Li, P.\*, Wu, K., An, B., You, J., Li, L., Ma, J., Ma, C., & Ran, B. (2025). [Goal-based neural physics vehicle trajectory prediction model](https://doi.org/10.1016/j.trc.2025.105283). *Transportation Research Part C: Emerging Technologies*, 179, 105283. (SCI, JIF: 7.9, Q1)
 
 26. Zhang, P., Huang, H., Zhou, H., **Shi, H.**, Long, K., & Li, X. (2025). Online adaptive platoon control for connected and automated vehicles via physics enhanced residual learning. *Transportation Research Part C: Emerging Technologies*, 178, 105242.
 
-27. Li, Z., Bao, Z., Meng, H., **Shi, H.**\*, Li, Q.\*, Yao, H., & Li, X. (2025). Interaction dataset of autonomous vehicles with traffic lights and signs. *Communications in Transportation Research*, 5, 100201. (SCI, JIF: 14.5, Q1)
+27. Li, Z., Bao, Z., Meng, H., **Shi, H.**\*, Li, Q.\*, Yao, H., & Li, X. (2025). [Interaction dataset of autonomous vehicles with traffic lights and signs](https://www.sciencedirect.com/science/article/pii/S2772424725000411?via%3Dihub). *Communications in Transportation Research*, 5, 100201. (SCI, JIF: 14.5, Q1)
 
 28. Ma, C., Zhou, H., Zhang, P., Ma, K., **Shi, H.**, & Li, X. (2025). Safety assurance adaptive control for modular autonomous vehicles. *Communications in Transportation Research*, 5, 100204.
 
-29. **Shi, H.**‡, Shi, K.‡, Wu, K., Li, W., Zhou, Y.\*, & Ran, B. (2025). A predictive deep-reinforcement-learning-based connected automated vehicle anticipatory longitudinal control in a mixed traffic lane change condition. *IEEE Internet of Things Journal*, 12(14), 26943–26954. (SCI, JIF: 8.2, Q1)
+29. **Shi, H.**‡, Shi, K.‡, Wu, K., Li, W., Zhou, Y.\*, & Ran, B. (2025). [A predictive deep-reinforcement-learning-based connected automated vehicle anticipatory longitudinal control in a mixed traffic lane change condition](https://ieeexplore.ieee.org/abstract/document/10988662). *IEEE Internet of Things Journal*, 12(14), 26943–26954. (SCI, JIF: 8.2, Q1)
 
-30. Tian, K.‡, **Shi, H.**‡, Zhou, Y., & Li, S. (2025). Physically analyzable AI-based nonlinear platoon dynamics modeling during traffic oscillation: A Koopman approach. *IEEE Transactions on Intelligent Transportation Systems*, 26(7), 10105–10115. (SCI, JIF: 7.9, Q1)
+30. Tian, K.‡, **Shi, H.**‡, Zhou, Y., & Li, S. (2025). [Physically analyzable AI-based nonlinear platoon dynamics modeling during traffic oscillation: A Koopman approach](https://ieeexplore.ieee.org/abstract/document/10954270). *IEEE Transactions on Intelligent Transportation Systems*, 26(7), 10105–10115. (SCI, JIF: 7.9, Q1)
 
-31. Ma, K., **Shi, H.**\*, Ma, C., Huang, Z., Wang, Q., & Li, X. (2025). Development, calibration, and validation of a novel nonlinear car-following model: Multivariate piecewise linear approach for adaptive cruise control vehicles. *Transportation Research Part E: Logistics and Transportation Review*, 199, 104031. (SCI, JIF: 8.3, Q1)
+31. Ma, K., **Shi, H.**\*, Ma, C., Huang, Z., Wang, Q., & Li, X. (2025). [Development, calibration, and validation of a novel nonlinear car-following model: Multivariate piecewise linear approach for adaptive cruise control vehicles](https://www.sciencedirect.com/science/article/pii/S1366554525000729). *Transportation Research Part E: Logistics and Transportation Review*, 199, 104031. (SCI, JIF: 8.3, Q1)
 
-32. Di, Y., Zhang, W., **Shi, H.**\*, Ding, H.\*, Huo, J., & Ran, B. (2025). The expressway network design problem for multiple urban subregions based on the macroscopic fundamental diagram. *Computer-Aided Civil and Infrastructure Engineering*, 40(14), 2032–2049. (SCI, JIF: 8.5, Q1)
+32. Di, Y., Zhang, W., **Shi, H.**\*, Ding, H.\*, Huo, J., & Ran, B. (2025). [The expressway network design problem for multiple urban subregions based on the macroscopic fundamental diagram](https://onlinelibrary.wiley.com/doi/full/10.1111/mice.13435). *Computer-Aided Civil and Infrastructure Engineering*, 40(14), 2032–2049. (SCI, JIF: 8.5, Q1)
 
-33. Long, K., Sheng, Z., **Shi, H.**\*, Li, X.\*, Chen, S., & Ahn, S. (2025). Physical enhanced residual learning (PERL) framework for vehicle trajectory prediction. *Communications in Transportation Research*, 5, 100166. (SCI, JIF: 12.5, Q1)
+33. Long, K., Sheng, Z., **Shi, H.**\*, Li, X.\*, Chen, S., & Ahn, S. (2025). [Physical enhanced residual learning (PERL) framework for vehicle trajectory prediction](https://www.sciencedirect.com/science/article/pii/S277242472500006X). *Communications in Transportation Research*, 5, 100166. (SCI, JIF: 12.5, Q1)
 
 34. Long, K., Ma, C., Li, H., Li, Z., Huang, H., **Shi, H.**, Huang, Z., Sheng, Z., Shi, L., Li, P., Chen, S., & Li, X. (2025). AI-enabled digital twin framework for safe and sustainable intelligent transportation. *Sustainability*, 17(10), 4391. (SCI, JIF: 3.3, Q2)
 
-35. Liu, H., **Shi, H.**\*, Yuan, T., Fu, S., & Ran, B. (2025). Bus travel feature inference with small samples based on multi-clustering topic model over Internet of Things. *Future Generation Computer Systems*, 163, 107525. (SCI, JIF: 6.2, Q1)
+35. Liu, H., **Shi, H.**\*, Yuan, T., Fu, S., & Ran, B. (2025). [Bus travel feature inference with small samples based on multi-clustering topic model over Internet of Things](https://www.sciencedirect.com/science/article/pii/S0167739X24004898). *Future Generation Computer Systems*, 163, 107525. (SCI, JIF: 6.2, Q1)
 
-36. **Shi, H.**, Dong, S., Wu, Y., Nie, Q., Zhou, Y., & Ran, B. (2025). Generative adversarial network for car following trajectory generation and anomaly detection. *Journal of Intelligent Transportation Systems*, 29(1), 53–66. (SCI, JIF: 2.8, Q2)
+36. **Shi, H.**, Dong, S., Wu, Y., Nie, Q., Zhou, Y., & Ran, B. (2025). [Generative adversarial network for car following trajectory generation and anomaly detection](https://www.tandfonline.com/doi/abs/10.1080/15472450.2023.2301691). *Journal of Intelligent Transportation Systems*, 29(1), 53–66. (SCI, JIF: 2.8, Q2)
 
 37. Long, K., Liang, Z., **Shi, H.**, Shi, L., Chen, S., & Li, X. (2024). Traffic oscillation mitigation with physics-enhanced residual learning (PERL)-based predictive control. *Communications in Transportation Research*, 4, 100154. (SCI, JIF: 12.5, Q1)
 
 38. Yue, X., **Shi, H.**, Zhou, Y., & Li, Z. (2024). Hybrid car following control for CAVs: Integrating linear feedback and deep reinforcement learning to stabilize mixed traffic. *Transportation Research Part C: Emerging Technologies*, 167, 104773. (SCI, JIF: 7.6, Q1)
 
-39. Nie, Q., Ou, J., Zhang, H., Lu, J., Li, S., & **Shi, H.**\*. (2024). A robust integrated multi-strategy bus control system via deep reinforcement learning. *Engineering Applications of Artificial Intelligence*, 133, 107986. (SCI, JIF: 7.5, Q1)
+39. Nie, Q., Ou, J., Zhang, H., Lu, J., Li, S., & **Shi, H.**\*. (2024). [A robust integrated multi-strategy bus control system via deep reinforcement learning](https://www.sciencedirect.com/science/article/pii/S0952197624001441). *Engineering Applications of Artificial Intelligence*, 133, 107986. (SCI, JIF: 7.5, Q1)
 
-40. Long, K., **Shi, H.**\*, Chen, Z., Liang, Z., Li, X.\*, & de Souza, F. (2024). Bi-scale car-following model calibration based on corridor-level trajectory. *Transportation Research Part E: Logistics and Transportation Review*, 186, 103497. (SCI, JIF: 8.3, Q1)
+40. Long, K., **Shi, H.**\*, Chen, Z., Liang, Z., Li, X.\*, & de Souza, F. (2024). [Bi-scale car-following model calibration based on corridor-level trajectory](https://www.sciencedirect.com/science/article/abs/pii/S1366554524000887). *Transportation Research Part E: Logistics and Transportation Review*, 186, 103497. (SCI, JIF: 8.3, Q1)
 
 41. Wu, R., Li, L., **Shi, H.**, Rui, Y., Ngoduy, D., & Ran, B. (2024). Integrated driving risk surrogate model and car-following behavior for freeway risk assessment. *Accident Analysis & Prevention*, 201, 107571. (SCI, JIF: 5.7, Q1)
 
-42. Wu, K., Zhou, Y., **Shi, H.**\*, Li, X., & Ran, B. (2024). Graph-based interaction-aware multimodal 2D vehicle trajectory prediction using diffusion graph convolutional networks. *IEEE Transactions on Intelligent Vehicles*, 9(2), 3630–3643. (SCI, JIF: 14.0, Q1)
+42. Wu, K., Zhou, Y., **Shi, H.**\*, Li, X., & Ran, B. (2024). [Graph-based interaction-aware multimodal 2D vehicle trajectory prediction using diffusion graph convolutional networks](https://ieeexplore.ieee.org/abstract/document/10352973). *IEEE Transactions on Intelligent Vehicles*, 9(2), 3630–3643. (SCI, JIF: 14.0, Q1)
 
 43. Liu, C., Sheng, Z., Chen, S., **Shi, H.**, & Ran, B. (2023). Longitudinal control of connected and automated vehicles among signalized intersections in mixed traffic flow with deep reinforcement learning approach. *Physica A: Statistical Mechanics and its Applications*, 629, 129189. (SCI, JIF: 2.8, Q2)
 
 44. Liu, H., Wu, K., Fu, S., **Shi, H.**\*, & Xu, H. (2023). Predictive analysis of vehicular lane changes: An integrated LSTM approach. *Applied Sciences*, 13(18), 10157. (SCI, JIF: 2.8, Q2)
 
-45. **Shi, H.**, Zhou, Y., Wu, K., Chen, S., Ran, B., & Nie, Q. (2023). Physics-informed deep reinforcement learning-based integrated two-dimensional car-following control strategy for connected automated vehicles. *Knowledge-Based Systems*, 269, 110485. (SCI, JIF: 7.2, Q1)
+45. **Shi, H.**, Zhou, Y., Wu, K., Chen, S., Ran, B., & Nie, Q. (2023). [Physics-informed deep reinforcement learning-based integrated two-dimensional car-following control strategy for connected automated vehicles](https://www.sciencedirect.com/science/article/pii/S0950705123002356). *Knowledge-Based Systems*, 269, 110485. (SCI, JIF: 7.2, Q1)
 
-46. **Shi, H.**, Chen, D., Zheng, N., Wang, X., Zhou, Y.\*, & Ran, B. (2023). A deep reinforcement learning based distributed control strategy for connected automated vehicles in mixed traffic platoon. *Transportation Research Part C: Emerging Technologies*, 148, 104019. (SCI, JIF: 7.6, Q1, **Top Cited** in Part C)
+46. **Shi, H.**, Chen, D., Zheng, N., Wang, X., Zhou, Y.\*, & Ran, B. (2023). [A deep reinforcement learning based distributed control strategy for connected automated vehicles in mixed traffic platoon](https://www.sciencedirect.com/science/article/pii/S0968090X23000086). *Transportation Research Part C: Emerging Technologies*, 148, 104019. (SCI, JIF: 7.6, Q1, **Top Cited** in Part C)
 
-47. **Shi, H.**, Zhou, Y.\*, Wang, X., Fu, S., Gong, S., & Ran, B. (2022). A deep reinforcement learning-based distributed connected automated vehicle control under communication failure. *Computer-Aided Civil and Infrastructure Engineering*, 37(15), 2033–2051. (SCI, JIF: 8.5, Q1)
+47. **Shi, H.**, Zhou, Y.\*, Wang, X., Fu, S., Gong, S., & Ran, B. (2022). [A deep reinforcement learning-based distributed connected automated vehicle control under communication failure](https://onlinelibrary.wiley.com/doi/epdf/10.1111/mice.12825). *Computer-Aided Civil and Infrastructure Engineering*, 37(15), 2033–2051. (SCI, JIF: 8.5, Q1)
 
-48. **Shi, H.**, Nie, Q., Fu, S., Wang, X., Zhou, Y.\*, & Ran, B. (2022). A distributed deep reinforcement learning-based integrated dynamic bus control system in a connected environment. *Computer-Aided Civil and Infrastructure Engineering*, 37(15), 2016–2032. (SCI, JIF: 8.5, Q1)
+48. **Shi, H.**, Nie, Q., Fu, S., Wang, X., Zhou, Y.\*, & Ran, B. (2022). [A distributed deep reinforcement learning-based integrated dynamic bus control system in a connected environment](https://onlinelibrary.wiley.com/doi/full/10.1111/mice.12803). *Computer-Aided Civil and Infrastructure Engineering*, 37(15), 2016–2032. (SCI, JIF: 8.5, Q1)
 
 49. Shi, K., Wu, Y., **Shi, H.**, Zhou, Y., & Ran, B. (2022). An integrated car-following and lane changing vehicle trajectory prediction algorithm based on a deep neural network. *Physica A: Statistical Mechanics and its Applications*, 599, 127303. (SCI, JIF: 2.8, Q2)
 
-50. **Shi, H.**, Zhou, Y.\*, Wu, K., Wang, X., Lin, Y., & Ran, B. (2021). Connected automated vehicle cooperative control with a deep reinforcement learning approach in a mixed traffic environment. *Transportation Research Part C: Emerging Technologies*, 133, 103421. (SCI, JIF: 7.6, Q1)
+50. **Shi, H.**, Zhou, Y.\*, Wu, K., Wang, X., Lin, Y., & Ran, B. (2021). [Connected automated vehicle cooperative control with a deep reinforcement learning approach in a mixed traffic environment](https://www.sciencedirect.com/science/article/pii/S0968090X21004150). *Transportation Research Part C: Emerging Technologies*, 133, 103421. (SCI, JIF: 7.6, Q1)
 
 51. Wu, Z., Chen, T., Xie, H., **Shi, H.**, Yang, Z., & Zhao, H. (2019). Optimization of valve strategy for high compression-ratio gasoline engine operating with Miller cycle. *Journal of Combustion Science and Technology*, 25(4), 331–339. (EI, JIF: 1.7, Q3)
 
@@ -149,7 +149,7 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 16. Bai, Y., Huang, R., & **Shi, H.**\* (2026). Graph Model-Driven Causal Inference for Non-Motorized Vehicle Behavior. *IEEE International Conference on Intelligent Transportation Systems (ITSC 2026)*. (Oral Presentation)
 
-17. Li, S., Ni, Y., Sun, J., Sun, J., & **Shi, H.**\* (2026). DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing. *European Conference on Computer Vision (ECCV 2026, Main Conference)*, pp. 512–530.
+17. Li, S., Ni, Y.\*, Sun, J., Sun, J., & **Shi, H.**\* (2026). [DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing](https://link.springer.com/chapter/10.1007/978-3-032-37577-3_28). *European Conference on Computer Vision (ECCV 2026, Main Conference)*, pp. 512–530.
 
 18. You, J., **Shi, H.**\*, et al. (2026). FollowGen: A Scaled Noise Conditional Diffusion Model for Car-Following Trajectory Prediction. *15th Asia-Pacific Conference on Transportation and the Environment (APTE 2026)*.
 
@@ -217,7 +217,7 @@ You can also find my latest publications on my [Google Scholar](https://scholar.
 
 50. **Shi, H.**, Chen, D., Zheng, N., Wang, X., Zhou, Y., & Ran, B. (2023). Distributed Connected Automated Vehicles Control under Real-Time Aggregated Macroscopic Car-Following Behavior Estimation Based on Deep Reinforcement Learning. *102nd Annual Meeting of the Transportation Research Board (TRB 2023)*, Washington, D.C. (Poster; TRBAM-23-02403)
 
-51. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). How to Collect Tribal Crash Data Properly? Experience from a New Wisconsin Crash Reporting System. *International Conference on Transportation and Development 2022*, pp. 48–60. (Conference Proceedings; DOI: 10.1061/9780784484333.005)
+51. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). [How to Collect Tribal Crash Data Properly? Experience from a New Wisconsin Crash Reporting System](https://ascelibrary.org/doi/abs/10.1061/9780784484333.005). *International Conference on Transportation and Development 2022*, pp. 48–60. (Conference Proceedings; DOI: 10.1061/9780784484333.005)
 
 52. Chen, T., **Shi, H.**\*, Vorhes, G., Parker, S. T., & Noyce, D. A. (2022). Tribal Crash Reporting System Improvements in Wisconsin. *101st Annual Meeting of the Transportation Research Board (TRB 2022)*, Washington, D.C. (Podium; TRBAM-22-02539)
 

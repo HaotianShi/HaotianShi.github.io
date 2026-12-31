@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: faculty
 title: "Awards"
 permalink: /awards/
 author_profile: true
