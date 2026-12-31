@@ -18,7 +18,7 @@ join_zh: >-
 
 Dr. Haotian Shi (石皓天) is currently a **Tenured Associate Professor** at the College of Transportation Engineering, Tongji University.
 
-He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison. His other degrees from UW–Madison and Tianjin University include an M.S. in Transportation Engineering, an M.S. and B.S. in Computer Science, and an M.S. and B.S. in Power Machinery & Engineering.
+He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison. His multidisciplinary academic background spans transportation engineering, computer science, and mechanical engineering. He holds degrees from UW–Madison and Tianjin University, including a Ph.D. and an M.S. in Transportation Engineering, an M.S. and a B.S. in Computer Science, and an M.S. and a B.S. in Power Machinery & Engineering.
 
 His research focuses on driving behavior modeling and prediction, connected and automated vehicle (CAV) control, traffic management, human–machine interaction in automated driving, and 3D scene generation for testing end-to-end autonomous driving systems.
 
