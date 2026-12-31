@@ -3,6 +3,12 @@ layout: faculty
 title: "Publications"
 permalink: /publications/
 author_profile: true
+# 更新论文只需编辑本文件。普通论文沿用原格式，标记放在代表作的编号正上方，单独一行。
+# <!-- selected image="示意图.png" month="06" -->
+# 1. Li, S., & **Shi, H.**\* (2027). [Title](https://doi.org/...). *Journal Name*.
+# 也可只写 <!-- selected --> 而不填任何参数。删除标记即可取消首页展示，不影响成果页。
+# 首页取最新 5 篇，按条目中的年份、标记中的月份降序。同年无月份排在有月份之后，同年月按本文件顺序。
+# 可选项用英文双引号。image 填 images/ 下的文件名，alt 为图片说明，code 为代码链接。未指定图片时自动匹配研究页配图或使用默认图。
 ---
 
 Dr. Shi’s latest publications are also available on his [Google Scholar](https://scholar.google.com/citations?user=_YbzjdUAAAAJ&hl=en) profile.
@@ -12,6 +18,7 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 1. Zhao, Y., Wang, J., Ni, Y., **Shi, H.**, Sun, J., & Sun, J. (2027). Towards pre-crash safety in closed-loop autonomous driving: A safety-feedback-guided curriculum and corrective replay framework. Accident Analysis & Prevention, 242, Article 108944.
 
+<!-- selected image="Risk3D.png" month="03" alt="RiskMatrix-3D framework" -->
 2. Xie, A., **Shi, H.**\*, Sun, J., & Sun, J. (2027). [RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting](https://doi.org/10.1016/j.trc.2026.106236). *Transportation Research Part C: Emerging Technologies*.
 
 3. Zhao, Y., Wang, J., Wang, S., Yan, Z., **Shi, H.**, Sun, J., Sun, J., & Ni, Y. (2027). Failure-driven diagnosis and targeted adaptation of vision–language models for safety-critical scene understanding in end-to-end autonomous driving. Accident Analysis & Prevention.
@@ -24,10 +31,12 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 7. Wang, J., **Shi, H.**, Zhao, Y., Zhao, X., Liang, H., Hang, P., & Sun, J. (2027). Chain-like cognitive processes in human-machine co-driving: Uncovering causal-chain mechanisms of driver takeover failure. *Transportation Research Part C: Emerging Technologies*, 194, 105972.
 
+<!-- selected image="TOR.png" month="12" alt="Stage-wise driver takeover model" -->
 8. Wang, J., Zhao, Y., Zhao, X., **Shi, H.**\*, & Sun, J. (2026). [Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design](https://doi.org/10.1016/j.trc.2026.105930). *Transportation Research Part C: Emerging Technologies*, 105930. (SCI, Q1)
 
 9. You, J., Li, P., Jiang, Z., Huang, Z., Gan, R., **Shi, H.**, & Ran, B. (2026). SEAL: Vision-language model-based safe end-to-end cooperative autonomous driving with adaptive long-tail modeling. *Accident Analysis & Prevention*, 238, 108748.
 
+<!-- selected image="Analytical.png" month="11" alt="Urban traffic flow recovery framework" -->
 10. Fu, S., **Shi, H.**\*, Liang, S., Ma, W., & Ran, B. (2026). [Recovering large-scale urban traffic flow data from sparse observations via analytical optimization](https://doi.org/10.1016/j.cacaie.2026.100180). *Computer-Aided Civil and Infrastructure Engineering*, 51, 100180. (SCI, Q1)
 
 11. Chen, Q., Liu, X., Ding, S., Chen, S., **Shi, H.**, & Liang, J. (2026). Observer-based control for vehicle platoons under uncertainties and measurement noise. *Journal of the Franklin Institute*, 363(15), 109016.
@@ -42,6 +51,7 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 16. 黄容，白玉，**石皓天**\*. (2026). 因果门控驱动的非机动车行为泛化预测与解释[J/OL]. 中国公路学报. 
 
+<!-- selected image="CooperativeDi.png" month="07" alt="Cooperative route guidance and flow control in a mixed road network" -->
 17. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, Zheng, X., & Ran, B. (2026). [Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network](https://doi.org/10.1109/TASE.2026.3713629). *IEEE Transactions on Automation Science and Engineering*, 23, 13136–13153. (SCI, JIF: 7.9, Q1)
 
 18. 孙剑，王洁，蒋溪彦，**石皓天**，李子睿，赵晓聪. (2026). 自动驾驶汽车驾驶人分阶段接管反应时间预测[J/OL]. *中国公路学报*, 1–25 [2026-06-07]. https://link.cnki.net/urlid/61.1313.u.20260507.1320.002.
@@ -149,6 +159,7 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 16. Bai, Y., Huang, R., & **Shi, H.**\* (2026). Graph Model-Driven Causal Inference for Non-Motorized Vehicle Behavior. *IEEE International Conference on Intelligent Transportation Systems (ITSC 2026)*. (Oral Presentation)
 
+<!-- selected image="DecoupleGS.png" month="09" alt="DecoupleGS framework" code="https://github.com/siyingli99/Aether" -->
 17. Li, S., Ni, Y.\*, Sun, J., Sun, J., & **Shi, H.**\* (2026). [DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing](https://link.springer.com/chapter/10.1007/978-3-032-37577-3_28). *European Conference on Computer Vision (ECCV 2026, Main Conference)*, pp. 512–530.
 
 18. You, J., **Shi, H.**\*, et al. (2026). FollowGen: A Scaled Noise Conditional Diffusion Model for Car-Following Trajectory Prediction. *15th Asia-Pacific Conference on Transportation and the Environment (APTE 2026)*.

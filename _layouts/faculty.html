@@ -79,40 +79,7 @@
    <a href="{{ base }}/research/#scene-testing"><span class="print p5"></span><span data-zh="三维场景生成与自动驾驶测试">3D Scene Generation &amp; AV Testing</span></a>
   </div>
  </section>
- <section id="selected-publications" class="wrap selected" aria-labelledby="papers-title">
-  <div class="section-head"><h2 id="papers-title" data-zh="代表性论文">Selected Publications</h2><a class="textlink" href="{{ base }}/publications/" data-zh="全部学术成果">All publications</a></div>
-  <article>
-   <img src="{{ base }}/images/Risk3D.png" alt="RiskMatrix-3D framework" loading="lazy">
-   <div><span class="venue">Transportation Research Part C · 2027</span>
-   <h3><a href="https://doi.org/10.1016/j.trc.2026.106236">RiskMatrix-3D: Dual-Risk Controllable Closed-Loop Testing for End-to-End Autonomous Driving Based on 3D Gaussian Splatting</a></h3>
-   <p>A. Xie, <strong>H. Shi*</strong>, J. Sun, J. Sun</p></div>
-  </article>
-  <article>
-   <img src="{{ base }}/images/TOR.png" alt="Stage-wise driver takeover model" loading="lazy">
-   <div><span class="venue">Transportation Research Part C · 2026</span>
-   <h3><a href="https://doi.org/10.1016/j.trc.2026.105930">Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design</a></h3>
-   <p>J. Wang, Y. Zhao, X. Zhao, <strong>H. Shi*</strong>, J. Sun</p></div>
-  </article>
-  <article>
-   <img src="{{ base }}/images/Analytical.png" alt="Urban traffic flow recovery framework" loading="lazy">
-   <div><span class="venue">Computer-Aided Civil and Infrastructure Engineering · 2026</span>
-   <h3><a href="https://doi.org/10.1016/j.cacaie.2026.100180">Recovering large-scale urban traffic flow data from sparse observations via analytical optimization</a></h3>
-   <p>S. Fu, <strong>H. Shi*</strong>, S. Liang, W. Ma, B. Ran</p></div>
-  </article>
-  <article>
-   <img src="{{ base }}/images/DecoupleGS.png" alt="DecoupleGS framework" loading="lazy">
-   <div><span class="venue">ECCV · 2026</span>
-   <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-37577-3_28">DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing</a></h3>
-   <p>S. Li, Y. Ni*, J. Sun, J. Sun, <strong>H. Shi*</strong> &nbsp; <a href="https://github.com/siyingli99/Aether" class="textlink" data-zh="项目代码">Code</a></p></div>
-  </article>
-  <article>
-   <img src="{{ base }}/images/CooperativeDi.png" alt="Cooperative route guidance and flow control in a mixed road network" loading="lazy">
-   <div><span class="venue">IEEE Transactions on Automation Science and Engineering · 2026</span>
-   <h3><a href="https://doi.org/10.1109/TASE.2026.3713629">Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network</a></h3>
-   <p>Y. Di, W. Zhang, H. Ding*, <strong>H. Shi*</strong>, X. Zheng, B. Ran</p></div>
-  </article>
-  <p class="note" data-zh="* 通讯作者">* Corresponding author</p>
- </section>
+ {% include faculty-publications.html %}
  <section class="join" id="join">
   <div class="wrap">
    <div><h2 data-zh="加入课题组">Join the Group</h2>
@@ -135,7 +102,7 @@
    <div class="results"><span role="status" aria-live="polite"></span><button class="textlink reset" type="button" data-zh="重置筛选">Reset filters</button></div>
   </section>
   {% endif %}
-  <div class="document">{{ content }}</div>
+  <div class="document">{% if path == '/publications/' %}{% include faculty-publications.html %}{% else %}{{ content }}{% endif %}</div>
  </div>
 {% endif %}
 </main>

@@ -1,0 +1,81 @@
+{%- comment -%}
+  Read the title, its optional link and the venue from the rendered APA citation.
+  Let Kramdown parse links so DOIs containing parentheses work as well.
+{%- endcomment -%}
+{%- assign details = rest | split: ')' | shift | join: ')' | strip -%}
+{%- assign punctuation = details | slice: 0 -%}
+{%- if punctuation == '.' -%}{%- assign details = details | remove_first: '.' | strip -%}{%- endif -%}
+{%- assign link_start = details | slice: 0, 9 -%}
+{%- assign url = '' -%}
+{%- if link_start == '<a href="' -%}
+  {%- assign link = details | split: '</a>' | first -%}
+  {%- assign url = link | split: '"' | slice: 1 | first -%}
+  {%- assign title = link | split: '>' | shift | join: '>' | strip_html -%}
+  {%- assign remaining = details | remove_first: link | remove_first: '</a>' -%}
+{%- else -%}
+  {%- assign title = details | split: '. <em>' | first -%}
+  {%- if title == details -%}{%- assign title = details | split: '. ' | first -%}{%- endif -%}
+  {%- assign remaining = details | remove_first: title -%}
+  {%- assign title = title | strip_html -%}
+{%- endif -%}
+{%- if remaining contains '<em>' -%}
+  {%- assign venue = remaining | split: '<em>' | slice: 1 | first | split: '</em>' | first -%}
+{%- else -%}
+  {%- assign venue = remaining | remove_first: '.' | strip | split: ',' | first | split: '.' | first -%}
+{%- endif -%}
+{%- if venue contains 'Transportation Research Part ' -%}
+  {%- assign venue = venue | split: ': ' | first -%}
+{%- elsif venue contains 'European Conference on Computer Vision' -%}
+  {%- assign venue = 'ECCV' -%}
+{%- endif -%}
+
+{%- comment -%}Convert surname/initial pairs to the homepage's initials-first format.{%- endcomment -%}
+{%- assign names = author_line | strip_html | replace: '&amp; ', '' | replace: '*.', '*' | split: ', ' -%}
+{%- capture byline -%}
+  {%- for name_part in names -%}
+    {%- assign pair = forloop.index0 | modulo: 2 -%}
+    {%- if pair == 1 -%}{%- continue -%}{%- endif -%}
+    {%- unless forloop.first -%}, {% endunless -%}
+    {%- assign initials = names[forloop.index] | strip -%}
+    {%- assign person = initials | remove: '*' | remove: '‡' | append: ' ' | append: name_part | strip -%}
+    {%- if person == 'H. Shi' -%}<strong>{%- endif -%}
+    {{- person | escape_once -}}
+    {%- if initials contains '*' -%}*{%- endif -%}
+    {%- if initials contains '‡' -%}‡{%- endif -%}
+    {%- if person == 'H. Shi' -%}</strong>{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- comment -%}Prefer an explicit filename, then the illustration already associated with this URL on Research.{%- endcomment -%}
+{%- assign src = '' -%}
+{%- if marker contains 'image="' -%}
+  {%- assign image = marker | split: 'image="' | last | split: '"' | first | remove_first: '/images/' | remove_first: 'images/' -%}
+  {%- assign src = '/images/' | append: image -%}
+{%- endif -%}
+{%- unless assets contains src -%}
+  {%- assign lookup_url = url | replace: '&amp;', '&' -%}
+  {%- if url.size > 0 and research.content contains lookup_url -%}
+    {%- assign related = research.content | split: lookup_url | slice: 1 | first | split: '### ' | first | split: '<h3' | first -%}
+    {%- if related contains 'src="/images/' -%}
+      {%- assign src = related | split: 'src="' | slice: 1 | first | split: '"' | first -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- unless assets contains src -%}
+  {%- assign key = title | split: ':' | first | strip -%}
+  {%- assign src = '/images/' | append: key | append: '.png' -%}
+{%- endunless -%}
+{%- assign alt = title -%}
+{%- if marker contains 'alt="' -%}{%- assign alt = marker | split: 'alt="' | last | split: '"' | first -%}{%- endif -%}
+{%- unless assets contains src -%}
+  {%- assign src = '/assets/faculty/lanes.svg' -%}
+  {%- assign alt = '' -%}
+{%- endunless -%}
+{%- assign code = '' -%}
+{%- if marker contains 'code="https://' -%}{%- assign code = marker | split: 'code="' | last | split: '"' | first -%}{%- endif %}
+  <article>
+   <img src="{{ base }}{{ src | escape }}" alt="{{ alt | escape_once }}" loading="lazy">
+   <div><span class="venue">{% if venue.size > 0 %}{{ venue | strip_html | escape_once }} · {% endif %}{{ year }}</span>
+   <h3>{% if url.size > 0 %}<a href="{{ url | escape_once }}">{{ title | escape_once }}</a>{% else %}{{ title | escape_once }}{% endif %}</h3>
+   <p>{{ byline }}{% if code.size > 0 %} &nbsp; <a href="{{ code | escape_once }}" class="textlink" data-zh="项目代码">Code</a>{% endif %}</p></div>
+  </article>

@@ -1,0 +1,54 @@
+{%- comment -%}
+  Both pages read the same Markdown, independently of which page Jekyll renders first.
+  include_relative reads the file with front matter, so skip the two YAML delimiters.
+{%- endcomment -%}
+{%- capture source -%}{% include_relative publications.md %}{%- endcapture -%}
+{%- assign parts = source | split: '---' | shift: 2 | join: '---' | split: '<!-- selected' -%}
+
+{%- if page.url == '/publications/' -%}
+  {%- comment -%}Remove markers before Markdown conversion to keep each numbered list intact.{%- endcomment -%}
+  {%- capture bibliography -%}
+    {{- parts.first -}}
+    {%- for part in parts offset:1 -%}
+      {%- assign marker = part | split: '-->' | first | append: '-->' -%}
+      {{- part | remove_first: marker | lstrip -}}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {{- bibliography | markdownify | lstrip -}}
+{%- else -%}
+  {%- assign cards = '' | split: '' -%}
+  {%- assign assets = site.static_files | map: 'path' -%}
+  {%- assign research = site.pages | where: 'url', '/research/' | first -%}
+  {%- capture paragraph_break %}
+
+{% endcapture -%}
+  {%- for part in parts offset:1 -%}
+    {%- unless part contains '-->' -%}{%- continue -%}{%- endunless -%}
+    {%- assign marker = part | split: '-->' | first -%}
+    {%- assign tag_end = marker | append: '-->' -%}
+    {%- assign entry = part | remove_first: tag_end | strip | split: paragraph_break | first -%}
+    {%- assign item_html = entry | markdownify | split: '</li>' | first | split: '<li>' | last -%}
+    {%- assign citation = item_html | remove: '<p>' | remove: '</p>' | newline_to_br | replace: '<br />', ' ' | strip_newlines | strip -%}
+    {%- assign author_line = citation | split: ' (' | first -%}
+    {%- assign rest = citation | remove_first: author_line | strip -%}
+    {%- assign year = rest | slice: 1, 4 | plus: 0 -%}
+    {%- if year < 1000 or year > 9999 -%}{%- continue -%}{%- endif -%}
+    {%- assign month = 0 -%}
+    {%- if marker contains 'month="' -%}
+      {%- assign month = marker | split: 'month="' | last | split: '"' | first | plus: 0 -%}
+      {%- if month < 1 or month > 12 -%}{%- assign month = 0 -%}{%- endif -%}
+    {%- endif -%}
+    {%- comment -%}Sort by YYYYMM and inverse position, so ties keep source order.{%- endcomment -%}
+    {%- assign rank = year | times: 100 | plus: month | times: 100000 | plus: forloop.rindex -%}
+    {%- capture card -%}{{ rank }}|{% include faculty-paper.html %}{%- endcapture -%}
+    {%- assign cards = cards | push: card -%}
+  {%- endfor -%}
+  {%- assign cards = cards | sort | reverse -%}
+  {%- if cards.size > 0 -%}
+ <section id="selected-publications" class="wrap selected" aria-labelledby="papers-title">
+  <div class="section-head"><h2 id="papers-title" data-zh="代表性论文">Selected Publications</h2><a class="textlink" href="{{ base }}/publications/" data-zh="全部学术成果">All publications</a></div>
+  {%- for item in cards limit:5 %}{{ item | split: '|' | shift | join: '|' | rstrip }}{% endfor %}
+  <p class="note" data-zh="* 通讯作者">* Corresponding author</p>
+ </section>
+  {%- endif -%}
+{%- endif -%}
