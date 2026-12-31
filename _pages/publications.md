@@ -51,7 +51,6 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 16. 黄容，白玉，**石皓天**\*. (2026). 因果门控驱动的非机动车行为泛化预测与解释[J/OL]. 中国公路学报. 
 
-<!-- selected image="CooperativeDi.png" month="07" alt="Cooperative route guidance and flow control in a mixed road network" -->
 17. Di, Y., Zhang, W., Ding, H.\*, **Shi, H.**\*, Zheng, X., & Ran, B. (2026). [Cooperative route guidance and flow control for mixed networks comprising expressway and arterial network](https://doi.org/10.1109/TASE.2026.3713629). *IEEE Transactions on Automation Science and Engineering*, 23, 13136–13153. (SCI, JIF: 7.9, Q1)
 
 18. 孙剑，王洁，蒋溪彦，**石皓天**，李子睿，赵晓聪. (2026). 自动驾驶汽车驾驶人分阶段接管反应时间预测[J/OL]. *中国公路学报*, 1–25 [2026-06-07]. https://link.cnki.net/urlid/61.1313.u.20260507.1320.002.
@@ -60,6 +59,7 @@ Dr. Shi’s latest publications are also available on his [Google Scholar](https
 
 20. Long, K., **Shi, H.**, Liu, J., Xiao, C., & Li, X. (2026). VLM-MPC: Model predictive controller augmented vision language model for autonomous driving. *Transportation Research Part C: Emerging Technologies*, 183, 105487.
 
+<!-- selected image="V2X-VLM.png" month="02" alt="V2X-VLM trajectories for straight, right-turn and left-turn maneuvers" -->
 21. You, J., Jiang, Z., Huang, Z., **Shi, H.**\*, Gan, R., Wu, K., Cheng, X., Li, X., & Ran, B. (2026). [V2X-VLM: End-to-end V2X cooperative autonomous driving through large vision-language models](https://linkinghub.elsevier.com/retrieve/pii/S0968090X25004619). *Transportation Research Part C: Emerging Technologies*, 183, 105457. (SCI, JIF: 7.9, Q1)
 
 22. You, J., Gan, R., Tang, W., Huang, Z., Liu, J., Jiang, Z., **Shi, H.**\*, et al. (2025). [FollowGen: A scaled noise conditional diffusion model for car-following trajectory prediction](https://doi.org/10.1016/j.commtr.2025.100215). *Communications in Transportation Research*, 5, 100215. (SCI, JIF: 14.5, Q1)
