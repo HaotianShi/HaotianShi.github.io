@@ -82,11 +82,9 @@
  {% include faculty-publications.html %}
  <section class="join" id="join">
   <div class="wrap">
-   <div><h2 data-zh="加入课题组">Join the Group</h2>
+   <h2 data-zh="加入课题组">Join the Group</h2>
    <p data-zh="{{ page.join_zh | escape }}">{{ page.join_en | escape }}</p>
-   <a class="textlink" href="mailto:{{ email }}">{{ email }}</a></div>
-   <div><a class="textlink" href="{{ base }}/team/" data-zh="课题组成员">Meet the team</a><a class="textlink" href="{{ base }}/experiences/" data-zh="教育与工作经历">Academic background</a>
-   </div>
+   <a class="textlink" href="mailto:{{ email }}">{{ email }}</a>
   </div>
  </section>
 {% else %}
