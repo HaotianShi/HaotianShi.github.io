@@ -9,7 +9,7 @@ author_profile: true
 - [**Siying Li**](https://tops.tongji.edu.cn/info/1161/2134.htm) (Fall 2024 – Present, Co-advised with Prof. Ying Ni)  
   *Research Area: End-to-End 3D Scenario Generation for Autonomous Driving*
 
-- [**Jie Wang**](https://tops.tongji.edu.cn/info/1162/2135.htm) (Fall 2024 – Present, Co-advised with Prof. Jian Sun)  
+- [**Jie Wang**](https://tops.tongji.edu.cn/info/1162/2135.htm) (Fall 2024 – Present, Integrated Master’s–PhD Program, Co-advised with Prof. Jian Sun)  
   *Research Area: Human–Vehicle Interaction in Autonomous Driving*  
 
 - [**Boya Sun**](https://tops.tongji.edu.cn/info/1161/2146.htm) (Fall 2024 – Present, Co-advised with Prof. Ying Ni)  
