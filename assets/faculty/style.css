@@ -28,7 +28,7 @@ svg{fill:currentColor;width:1.25em;height:1.25em;flex-shrink:0}
 .head{height:79px;gap:clamp(.9rem,1.7vw,1.5rem)}
 .brand{gap:.72rem;font-size:1.39rem;color:#113663;white-space:nowrap;letter-spacing:-.035em;font-weight:620;margin-right:auto}
 .brand:hover,.nav a:hover,.topics a:hover,.contact a:hover{text-decoration:none}
-.nav{align-self:stretch;white-space:nowrap;gap:clamp(1rem,1.52vw,1.45rem);font-size:.94rem;font-weight:500;letter-spacing:-.017em;color:#283c53}
+.nav{align-self:stretch;white-space:nowrap;gap:clamp(.875rem,4vw - 2.25rem,1.125rem);font-size:clamp(1rem,1.3vw,1.0625rem);font-weight:500;letter-spacing:-.017em;color:#283c53}
 .nav>a{height:100%;position:relative;color:inherit}
 .nav a:hover,.nav a[aria-current],.lang:hover{color:var(--blue)}
 .nav>a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;background:var(--blue);height:3px}
@@ -146,7 +146,7 @@ footer{border-top:1px solid var(--rule)}
 .document ol strong{color:#144c88}
 .document ol li:before{content:attr(data-year);position:absolute;left:0;top:1.2rem;font-size:.93rem;color:var(--blue);font-weight:605}
 @media(min-width:931px) and (max-width:1250px){
- .head{width:min(94%,1152px);gap:1.15rem}.nav{gap:1.28vw;font-size:.905rem}.lang{padding-left:1rem}.brand{font-size:1.22rem;gap:.56rem}.brand img{width:38px;height:38px}
+ .head{width:min(94%,1152px);gap:1.15rem}.nav{gap:clamp(.75rem,4vw - 2rem,1.125rem);font-size:clamp(1rem,1.4vw,1.0625rem)}.lang{padding-left:1rem}.brand{font-size:1.22rem;gap:.56rem}.brand img{width:38px;height:38px}
 }
 @media(min-width:931px) and (max-width:1080px){
  .head{display:grid;height:auto;grid-template-columns:1fr max-content;gap:0;padding-top:.72rem}.head .nav{grid-area:2/1/3/3;height:47px;gap:0;justify-content:space-between}.head .lang{grid-area:1/2/2/3;border:0}
@@ -159,7 +159,7 @@ footer{border-top:1px solid var(--rule)}
 @media(max-width:930px){
  .head{height:69px}.menu{display:flex;color:var(--navy);padding:.5em;margin-right:-.5em}.menu svg{width:22px;height:22px}
  .lang{border:0}.head{gap:1.35rem}.brand{font-size:1.34rem}
- .nav{display:none;position:absolute;inset:100% 0 auto 0;padding:.7rem 4.5% 1rem;box-shadow:0 20px 22px #0b214411;max-height:calc(100dvh - 69px);overflow:auto;background:#fff;border-top:1px solid var(--rule);font-size:1rem}
+ .nav{display:none;position:absolute;inset:100% 0 auto 0;padding:.7rem 4.5% 1rem;box-shadow:0 20px 22px #0b214411;max-height:calc(100dvh - 69px);overflow:auto;background:#fff;border-top:1px solid var(--rule);font-size:1.0625rem}
  .head.expanded .nav{display:block}
  .nav>a{width:100%;padding:.65rem 0}
  .nav>a[aria-current]:after{display:none}
