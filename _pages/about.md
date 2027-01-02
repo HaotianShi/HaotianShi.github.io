@@ -20,7 +20,7 @@ Dr. Haotian Shi (石皓天) is currently a **Tenured Associate Professor** at th
 
 He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison. His multidisciplinary academic background includes degrees from UW–Madison and Tianjin University in Transportation Engineering (Ph.D., M.S.), Computer Science (M.S., B.S.), and Power Machinery & Engineering (M.S., B.S.).
 
-His research aims to advance <strong style="color: inherit;">safe, efficient, and trustworthy autonomous transportation systems (ATS)</strong> by understanding and optimizing interactions among humans, automated vehicles, and transportation infrastructure. His work spans driving behavior modeling and prediction, connected and automated vehicle (CAV) control, traffic management, human–machine interaction in automated driving, and 3D scene generation for testing end-to-end autonomous driving systems.
+His research aims to advance <strong style="color: var(--blue);">safe, efficient, and trustworthy autonomous transportation systems (ATS)</strong> by understanding and optimizing interactions among humans, automated vehicles, and transportation infrastructure. His work spans driving behavior modeling and prediction, connected and automated vehicle (CAV) control, traffic management, human–machine interaction in automated driving, and 3D scene generation for testing end-to-end autonomous driving systems.
 
 Dr. Shi has served as principal investigator on multiple national, provincial, and ministerial research projects. Three were funded by the National Natural Science Foundation of China (NSFC) through its Excellent Young Scientists Fund, General Program, and Young Scientists Fund (Category C).
 
