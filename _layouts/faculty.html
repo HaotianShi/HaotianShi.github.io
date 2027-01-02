@@ -30,7 +30,13 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast">
  <div class="wrap head">
-  <a class="brand" href="{{ base }}/"><img src="{{ base }}/images/tongji.png" width="43" height="43" alt=""><span data-zh="同济大学">Tongji University</span></a>
+  <a class="brand" href="{{ base }}/">
+   <img src="{{ base }}/images/tongji.png" width="46" height="46" alt="">
+   <span class="brand-text">
+    <span data-zh="石皓天">{{ name | escape }}</span>
+    <span class="brand-school" data-zh="同济大学">Tongji University</span>
+   </span>
+  </a>
   <nav class="nav" id="navigation" aria-label="Primary">
    <a href="{{ base }}/" data-zh="首页">About</a>
    <a href="{{ base }}/experiences/" data-zh="个人经历">Background</a>
