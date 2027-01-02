@@ -18,13 +18,13 @@ join_zh: >-
 
 Dr. Haotian Shi (石皓天) is currently a **Tenured Associate Professor** at the College of Transportation Engineering, Tongji University.
 
-He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison. His multidisciplinary academic background spans transportation engineering, computer science, and mechanical engineering. He holds degrees from UW–Madison and Tianjin University, including a Ph.D. and an M.S. in Transportation Engineering, an M.S. and a B.S. in Computer Science, and an M.S. and a B.S. in Power Machinery & Engineering.
+He received his Ph.D. in Transportation Engineering from the University of Wisconsin–Madison. His multidisciplinary academic background includes degrees from UW–Madison and Tianjin University in Transportation Engineering (Ph.D., M.S.), Computer Science (M.S., B.S.), and Power Machinery & Engineering (M.S., B.S.).
 
 His research focuses on driving behavior modeling and prediction, connected and automated vehicle (CAV) control, traffic management, human–machine interaction in automated driving, and 3D scene generation for testing end-to-end autonomous driving systems.
 
 Dr. Shi has served as principal investigator on multiple national, provincial, and ministerial research projects. Three were funded by the National Natural Science Foundation of China (NSFC) through its Excellent Young Scientists Fund, General Program, and Young Scientists Fund (Category C).
 
-He has authored **more than 100 papers** published or accepted in leading transportation and computer science journals and conferences, including Transportation Research Parts C and E, IEEE T-ITS, CACAIE, ECCV, and ICLR. He holds **more than 30 granted invention patents** in the United States and China.
+He has authored more than 100 papers published or accepted in leading transportation and computer science journals and conferences, including Transportation Research Parts C and E, IEEE T-ITS, CACAIE, ECCV, and ICLR. He holds more than 30 granted invention patents in the United States and China.
 
 </div>
 
@@ -36,7 +36,7 @@ He has authored **more than 100 papers** published or accepted in leading transp
 
 主要研究方向包括自动驾驶行为建模与控制优化、端到端算法测试与场景生成、智能驾驶人机交互、智能网联交通系统等。主持国家自然科学基金项目 3 项（优青（海外）、面上项目、青年C 类），另主持多项国家级、省部级科研项目。
 
-在 TR Part C/E、IEEE Transactions 系列期刊、CACAIE、ECCV、ICLR 等国际顶级期刊和会议上发表或获录用学术论文 **100 余篇**，获中美授权发明专利 **30 余项**。
+在 TR Part C/E、IEEE Transactions 系列期刊、CACAIE、ECCV、ICLR 等国际顶级期刊和会议上发表或获录用学术论文 100 余篇，获中美授权发明专利 30 余项。
 
 入选国家级青年人才计划、上海市白玉兰人才计划（海外）、上海市晨光计划。获美国威斯康辛智能交通协会奖（年度唯一获奖者）、SAE 汽车智能交通技术创新奖一等奖、IEEE“塑造智能交通未来”一等奖等奖项。作为指导教师，带队获国家自然科学基金委指导的首届 OnSite 自动驾驶算法挑战赛高速赛段第三名。
 
